@@ -12,7 +12,6 @@ Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate**, driven by a 
 - **Generative & Agentic AI:** Learning and experimenting with LLMs, LangChain, LangGraph, and PyTorch to build practical AI projects.
 - **CS Fundamentals & Systems:** Exploring core systems concepts—Linux, Operating Systems, Computer Networks, and DBMS.
 - **Databases & SQL:** Writing clean SQL queries and working with relational databases like MySQL and PostgreSQL.
-- **Web3 & Decentralized Technologies:** Exploring the fundamentals of blockchain, decentralized systems, and how Web3 is shaping the future of the internet.
 
 ---
 
