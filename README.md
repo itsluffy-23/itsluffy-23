@@ -2,7 +2,7 @@
 
 **Generative & Agentic AI | Competitive Programmer 🚀**
 
-Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate at LNMIIT, Jaipur**, driven by a passion for writing clean, optimal code and understanding how systems work under the hood. From building a UNIX shell from scratch in C++ to exploring Generative and Agentic AI workflows, I love tackling tough engineering and algorithmic challenges.
+Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate at LNMIIT, Jaipur**, driven by a passion for writing clean, optimal code and understanding how systems work under the hood.
 
 ---
 
