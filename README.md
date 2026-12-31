@@ -28,13 +28,13 @@ Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate at LNMIIT, Jaip
 
 ### 🚀 Currently:
 
-I'm pursuing my **B.Tech in Computer Science & Engineering at LNMIIT** and am part of the **NVIDIA Developer & 6G Developer Program**. Right now, I'm diving deeper into core CS systems, building projects in Generative & Agentic AI, and consistently grinding competitive programming.
+I'm pursuing my **B.Tech in Computer Science & Engineering** and am part of the **NVIDIA Developer & 6G Developer Program**. Right now, I'm diving deeper into core CS systems, building projects in Generative & Agentic AI, and consistently grinding competitive programming. I'm always eager to **explore new technologies**, **adapt quickly**, and **keep upskilling** along the way.
 
 ---
 
 ### 📬 Let's Connect!
 
-Feel free to reach out if you'd like to collaborate on AI/systems projects, discuss algorithms, or just chat about tech!
+Feel free to reach out if you'd like to collaborate on exciting projects, or just chat!
 
 <p align="left">
   <a href="mailto:itsaryank05@gmail.com" target="_blank">
