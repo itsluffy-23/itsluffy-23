@@ -46,10 +46,3 @@ Feel free to reach out if you'd like to collaborate on AI/systems projects, disc
 </p>
 
 ---
-
-### 📊 My GitHub Activity:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AryanKhandelwal5&theme=vue-dark&show_icons=true&hide_border=false&count_private=true" alt="Aryan's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryanKhandelwal5&theme=vue-dark&show_icons=true&hide_border=false&layout=compact" alt="Aryan's Top Languages" />
-</p>
