@@ -8,10 +8,10 @@ Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate at LNMIIT, Jaip
 
 ### 💻 What I Do & What I'm Passionate About:
 
-- **Generative & Agentic AI:** Exploring LLMs, tool-calling workflows, and intelligent systems using LangGraph, LangChain, PyTorch, and Pydantic.
-- **Competitive Programming & DSA:** Actively competing and sharpening my algorithmic problem-solving skills with a focus on clean, optimal C++ code.
-- **Systems & Internals:** Diving deep into Linux/UNIX internals, Operating Systems, Computer Networks, and low-level C++ development.
-- **Data & Databases:** Working with Python data stacks and writing clean, efficient SQL queries.
+- **Competitive Programming & DSA:** Regularly practicing algorithms and data structures in C++ to write cleaner, faster code.
+- **Generative & Agentic AI:** Learning and experimenting with LLMs, LangChain, LangGraph, and PyTorch to build practical AI projects.
+- **CS Fundamentals & Systems:** Exploring how things work under the hood—Linux, Operating Systems, and core C++ concepts.
+- **Databases & SQL:** Writing clean SQL queries and working with relational databases like MySQL and PostgreSQL.
 
 ---
 
