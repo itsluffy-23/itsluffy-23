@@ -19,7 +19,7 @@ Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate at LNMIIT, Jaip
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | **C++**, **Python**, Java, C, SQL, Bash/Shell |
+| **Languages** | **C++**, **Python**, **Java**, C, SQL, Bash/Shell |
 | **AI & Data** | LangGraph, LangChain, PyTorch, NumPy, Matplotlib, Seaborn, Pydantic |
 | **Databases** | MySQL, PostgreSQL |
 | **Systems & Tools** | Linux, Git |
