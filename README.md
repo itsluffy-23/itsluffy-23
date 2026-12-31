@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<h1 align="center">Hi 👋, I'm Aryan Khandelwal 😊</h1>
+<h1 align="center">Hi there! I'm Aryan! 👋 </h1>
 <h3 align="center"> Computer Science Student | Software Engineering Student | Competitive Programmer </h3>
 
 <p align="left"> <a href="https://github.com/AryanKhandelwal5"><img src="https://www.pinterest.com/ideas/github-logo/950517191867/" alt="Recursion?" /></a> </p>
