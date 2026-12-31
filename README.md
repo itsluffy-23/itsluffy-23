@@ -10,7 +10,7 @@ Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate**, driven by a 
 
 - **Competitive Programming & DSA:** Regularly practicing algorithms and data structures in C++ to write cleaner, faster code.
 - **Generative & Agentic AI:** Learning and experimenting with LLMs, LangChain, LangGraph, and PyTorch to build practical AI projects.
-- **CS Fundamentals & Systems:** Exploring how things work under the hood—Linux, Operating Systems, Computer Networks, and DBMS.
+- **CS Fundamentals & Systems:** Exploring core systems concepts—Linux, Operating Systems, Computer Networks, and DBMS.
 - **Databases & SQL:** Writing clean SQL queries and working with relational databases like MySQL and PostgreSQL.
 - **Web3 & Decentralized Technologies:** Exploring the fundamentals of blockchain, decentralized systems, and how Web3 is shaping the future of the internet.
 
@@ -46,4 +46,4 @@ Feel free to reach out if you'd like to collaborate on exciting projects, or jus
   </a>
 </p>
 
----
+-----
