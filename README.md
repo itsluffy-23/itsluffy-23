@@ -21,7 +21,7 @@ Welcome to my digital workshop! I'm a **B.Tech CSE undergraduate**, driven by a 
 | :--- | :--- |
 | **Languages** | **C++**, **Python**, **Java**, C, **SQL**, Bash/Shell |
 | **AI & Data** | LangGraph, LangChain, PyTorch, NumPy, Matplotlib, Seaborn, Pydantic |
-| **Databases** | MySQL, PostgreSQL |
+| **Databases** | PostgreSQL, MySQL |
 | **Systems & Tools** | Linux, Git |
 
 ---
